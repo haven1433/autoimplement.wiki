@@ -1,5 +1,3 @@
-# Example Usage
-
 I have a project where I want to reference code created by AutoImplement. For simplicity, I decide that I want that project to own the generated code. So I put AutoImplement in a folder called "libs\AutoImplement" in my solution folder, and add the following pre-build event to the project:
 
 ```
