@@ -6,4 +6,3 @@
 * [[Methods|Stubs: Simple Method Usage]]
 * [[Events|Stubs: Simple Event Usage]]
 * [[Additional Members for Class Stubs|Stubs: Classes]]
-* [[Accessing base virtual implementations|Stubs: Virtual Members]]
